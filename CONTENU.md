@@ -258,7 +258,7 @@ Marque-Page, SARL au capital de 10 000 €, 21 rue des Tilleuls, 25200 Montbé
 
 **Hébergement**
 
-[À compléter : l’hébergeur réel de votre site, son adresse.]
+Netlify
 
 **Données personnelles**
 
@@ -266,4 +266,21 @@ Les données du formulaire de contact servent uniquement à répondre à votre d
 
 **Crédits**
 
-Site réalisé par [prénom et nom], étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : [auteurs, Unsplash]. Vidéo : [auteur, Pexels]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).
+Site réalisé par Sara Olhot, étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies :[BanhKem 236](https://unsplash.com/@yutaka_toshiro_236?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/cozy-cafe-interior-with-bookshelves-and-seating-areas-xoKbH8VERR0?utm_source=sae105_kit&utm_medium=referral) |
+| `item-1-rencontre-avec-helene-varenne.jpg` | Item 1 · Rencontre avec Hélène Varenne (et fiche 1) | Photo de [Andres Molina](https://unsplash.com/@nomadicfitlust?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-wooden-table-topped-with-books-and-a-globe-wzA_KBk-Elk?utm_source=sae105_kit&utm_medium=referral) |
+| `item-2-club-de-lecture-premiers-romans.jpg` | Item 2 · Club de lecture : premiers romans (et fiche 2) | Photo de [Ninthgrid](https://unsplash.com/@ninthgrid_?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/three-women-sitting-on-a-couch-reading-a-book-Dos4d3uIs1U?utm_source=sae105_kit&utm_medium=referral) |
+| `item-3-contes-au-coin-du-feu.jpg` | Item 3 · Contes au coin du feu | Photo de [Michał Parzuchowski](https://unsplash.com/@mparzuchowski?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/child-reading-book-at-wooden-table-BPXSTl_HBhk?utm_source=sae105_kit&utm_medium=referral) |
+| `item-4-rencontre-avec-samuel-kerbrat.jpg` | Item 4 · Rencontre avec Samuel Kerbrat | Photo de [Martin Baron](https://unsplash.com/@elmartinbaron?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-woman-writing-on-a-notebook-with-a-pen-Sdu_-nbBl1A?utm_source=sae105_kit&utm_medium=referral) |
+| `item-5-club-de-lecture-polars.jpg` | Item 5 · Club de lecture : polars | Photo de [Debby Hudson](https://unsplash.com/@hudsoncrafted?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/white-paper-beside-white-ceramic-mug-RbzUpePwH4A?utm_source=sae105_kit&utm_medium=referral) |
+| `item-6-atelier-d-ecriture.jpg` | Item 6 · Atelier d'écriture | Photo de [Clay Banks](https://unsplash.com/@claybanks?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/open-notebook-with-pen-and-pencils-on-desk-n9AaeihA9HI?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-1-galerie-1.jpg` | Fiche 1 · galerie | Photo de [Metin Ozer](https://unsplash.com/@metinozer?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/person-sits-on-chair-near-tables-wSGt8zYd-qA?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Jingxi Lau](https://unsplash.com/@imajingation?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-in-white-dress-shirt-sitting-on-chair-iEirSAd7sk4?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/woman-in-brown-long-sleeve-shirt-sitting-by-the-window-GgtxccOjIXE?utm_source=sae105_kit&utm_medium=referral) |
+| `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Angelina](https://unsplash.com/@anges360?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/bookshelves-and-cafe-counter-interior-iiPnUo-zOr8?utm_source=sae105_kit&utm_medium=referral)
+
+ . Vidéo : Büşra Yaman
+ https://www.pexels.com/fr-fr/download/video/9115655/
+ 
+ . Polices : Grandstander et Lexend, sous licence SIL Open Font License 1.1 (OFL).
+ 
+ . Icônes : Lucide (licence ISC).

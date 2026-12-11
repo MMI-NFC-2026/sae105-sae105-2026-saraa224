@@ -17,3 +17,4 @@ Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les expor
 | `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Jingxi Lau](https://unsplash.com/@imajingation?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/man-in-white-dress-shirt-sitting-on-chair-iEirSAd7sk4?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [Priscilla Du Preez 🇨🇦](https://unsplash.com/@priscilladupreez?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/woman-in-brown-long-sleeve-shirt-sitting-by-the-window-GgtxccOjIXE?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Angelina](https://unsplash.com/@anges360?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/bookshelves-and-cafe-counter-interior-iiPnUo-zOr8?utm_source=sae105_kit&utm_medium=referral) |
+
