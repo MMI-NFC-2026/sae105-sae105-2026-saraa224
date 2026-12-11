@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Marque-Page</title>
+    <meta name="description" content="Contacter la librairie Marque-Page : formulaire, adresse, horaires d’ouverture, courriel et téléphone.">
+
+    <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="header__logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu" aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <ul class="menu-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Contact</span></li>
+        </ol>
+      </nav>
+
+      <h1>Contact</h1>
+      <p class="lead">Un livre à commander, une rencontre à réserver, une idée de club ? Écrivez-nous, ou passez nous voir : le café est toujours chaud.</p>
+
+      <!-- action : à brancher sur un service (Formspree, Netlify Forms…) -->
+      <form class="contact-form" action="#" method="post">
+        <p class="field">
+          <label for="contact-nom">Nom</label>
+          <input id="contact-nom" name="nom" type="text" autocomplete="name" required>
+        </p>
+        <p class="field">
+          <label for="contact-courriel">Courriel</label>
+          <input id="contact-courriel" name="courriel" type="email" autocomplete="email" aria-describedby="contact-courriel-aide" required>
+          <small id="contact-courriel-aide">Pour vous répondre — jamais transmis.</small>
+        </p>
+        <p class="field">
+          <label for="contact-telephone">Téléphone (facultatif)</label>
+          <input id="contact-telephone" name="telephone" type="tel" autocomplete="tel">
+        </p>
+        <p class="field">
+          <label for="contact-objet">Objet</label>
+          <select id="contact-objet" name="objet" required>
+            <option value="">Choisir un objet</option>
+            <option value="rencontre">Réserver une rencontre</option>
+            <option value="livre">Commander un livre</option>
+            <option value="club">Club de lecture</option>
+            <option value="autre">Autre</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="5" required></textarea>
+        </p>
+        <p class="field field--check">
+          <input id="contact-consentement" name="consentement" type="checkbox" required>
+          <label for="contact-consentement">J’accepte que mes données servent uniquement à traiter ma demande.</label>
+        </p>
+        <button class="btn btn--primary" type="submit">Envoyer le message <img src="assets/icons/fleche-clair.svg" alt="" width="24" height="24"></button>
+      </form>
+
+      <section class="section" aria-labelledby="trouver">
+        <h2 id="trouver">Nous trouver</h2>
+        <address class="contact-info">
+          <p><img src="assets/icons/lieu.svg" alt="" width="24" height="24"> 21 rue des Tilleuls, 25200 Montbéliard</p>
+          <p><img src="assets/icons/horloge.svg" alt="" width="24" height="24"> du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+          <p><img src="assets/icons/courriel.svg" alt="" width="24" height="24"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></p>
+          <p><img src="assets/icons/telephone.svg" alt="" width="24" height="24"> <a href="tel:+33353010088">03 53 01 00 88</a></p>
+        </address>
+        <img class="map" src="assets/img/plan-d-acces.avif" alt="Plan : la librairie est au 21 rue des Tilleuls, à Montbéliard" width="624" height="400" loading="lazy">
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="site-footer__logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+      <address class="site-footer__address">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p><img src="assets/icons/courriel-clair.svg" alt="" width="24" height="24"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></p>
+        <p><img src="assets/icons/telephone-clair.svg" alt="" width="24" height="24"> <a href="tel:+33353010088">03 53 01 00 88</a></p>
+      </address>
+      <nav aria-label="Pied de page">
+        <ul class="footer-list">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mentions légales — Marque-Page</title>
+    <meta name="description" content="Mentions légales du site de la librairie Marque-Page : éditeur, hébergement, données personnelles, crédits.">
+
+    <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="header__logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu" aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <ul class="menu-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Mentions légales</span></li>
+        </ol>
+      </nav>
+
+      <h1>Mentions légales</h1>
+
+      <section class="section" aria-labelledby="m0">
+        <h2 id="m0">Éditeur du site</h2>
+        <p>Marque-Page, SARL au capital de 10 000 €, 21 rue des Tilleuls, 25200 Montbéliard. RCS : [numéro fictif]. Directrice de la publication : Lucie Ferrand, gérante.</p>
+      </section>
+
+      <section class="section" aria-labelledby="m1">
+        <h2 id="m1">Hébergement</h2>
+        <p>[À compléter : l’hébergeur réel de votre site, son adresse.]</p>
+      </section>
+
+      <section class="section" aria-labelledby="m2">
+        <h2 id="m2">Données personnelles</h2>
+        <p>Les données du formulaire de contact servent uniquement à répondre à votre demande. Elles ne sont ni cédées ni conservées au-delà d’un an. Vous pouvez demander leur suppression à <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a>.</p>
+      </section>
+
+      <section class="section" aria-labelledby="m3">
+        <h2 id="m3">Crédits</h2>
+        <p>Site réalisé par [prénom et nom], étudiant·e en BUT MMI, dans le cadre d’une SAÉ — client fictif. Photographies : [auteurs, reprendre CREDITS.md]. Vidéo : [auteur]. Polices : [noms et licence]. Icônes : Lucide (licence ISC).</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="site-footer__logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+      <address class="site-footer__address">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p><img src="assets/icons/courriel-clair.svg" alt="" width="24" height="24"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></p>
+        <p><img src="assets/icons/telephone-clair.svg" alt="" width="24" height="24"> <a href="tel:+33353010088">03 53 01 00 88</a></p>
+      </address>
+      <nav aria-label="Pied de page">
+        <ul class="footer-list">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>La librairie — Marque-Page</title>
+    <meta name="description" content="L’histoire de Marque-Page, librairie indépendante installée dans une ancienne mercerie de Montbéliard : l’équipe, les partenaires, la vidéo.">
+
+    <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="header__logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu" aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <ul class="menu-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html" aria-current="page">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">La librairie</span></li>
+        </ol>
+      </nav>
+
+      <h1>La librairie</h1>
+      <p class="lead">Marque-Page a ouvert en 2018 dans une ancienne mercerie du centre-ville. Trois libraires, 12 000 livres, et une conviction : une librairie est un lieu où l’on reste.</p>
+
+      <figure class="video">
+        <video controls preload="none" poster="assets/img/video-poster.avif" width="624" height="351">
+          <source src="assets/video/une-rencontre-d-autrice.mp4" type="video/mp4">
+          <track kind="subtitles" src="assets/video/une-rencontre-d-autrice.fr.vtt" srclang="fr" label="Français" default>
+          <p>Votre navigateur ne lit pas la vidéo. <a href="assets/video/une-rencontre-d-autrice.mp4">Télécharger la vidéo</a>.</p>
+        </video>
+        <figcaption>Une rencontre d’autrice — 1 min 30, sous-titrée</figcaption>
+      </figure>
+
+      <section class="section" aria-labelledby="histoire">
+        <h2 id="histoire">Notre histoire</h2>
+        <p>Quand la mercerie de Mme Goux a fermé, après cinquante ans, ses tiroirs en bois sont restés. Ils rangent aujourd’hui les livres de poche, et les enfants y cherchent encore des boutons oubliés.</p>
+        <p>Le café est arrivé deux ans plus tard, pour que les lecteurs puissent rester. Depuis, la librairie accueille plus de soixante rencontres par an et trois clubs de lecture, dont un réservé aux adolescents.</p>
+      </section>
+
+      <figure class="quote">
+        <blockquote>
+          <p>« Un libraire, ce n’est pas quelqu’un qui vend des livres. C’est quelqu’un qui vous en fait lire un que vous n’auriez jamais ouvert. »</p>
+        </blockquote>
+        <figcaption>Lucie Ferrand, libraire et fondatrice</figcaption>
+      </figure>
+
+      <section class="section" aria-labelledby="equipe">
+        <h2 id="equipe">L’équipe</h2>
+        <ul class="team-list">
+          <li class="member">
+            <h3 class="member__name">Lucie Ferrand</h3>
+            <p class="member__job">Libraire, fondatrice</p>
+          </li>
+          <li class="member">
+            <h3 class="member__name">Malik Diop</h3>
+            <p class="member__job">Libraire, rayon polar et bande dessinée</p>
+          </li>
+          <li class="member">
+            <h3 class="member__name">Emma Grandjean</h3>
+            <p class="member__job">Libraire jeunesse</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="partenaires">
+        <h2 id="partenaires">Nos partenaires</h2>
+        <ul class="logos">
+          <li><img src="assets/icons/logo-soleil.svg" alt="" width="24" height="24"> Torréfaction du Faubourg</li>
+          <li><img src="assets/icons/logo-livre.svg" alt="" width="24" height="24"> Éditions du Pont-Levis</li>
+          <li><img src="assets/icons/logo-eclair.svg" alt="" width="24" height="24"> Festival Les Mots de l’Hiver</li>
+          <li><img src="assets/icons/logo-hexagone.svg" alt="" width="24" height="24"> Imprimerie Lambert</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="site-footer__logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+      <address class="site-footer__address">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p><img src="assets/icons/courriel-clair.svg" alt="" width="24" height="24"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></p>
+        <p><img src="assets/icons/telephone-clair.svg" alt="" width="24" height="24"> <a href="tel:+33353010088">03 53 01 00 88</a></p>
+      </address>
+      <nav aria-label="Pied de page">
+        <ul class="footer-list">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>

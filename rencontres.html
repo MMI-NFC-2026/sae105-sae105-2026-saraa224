@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Les rencontres de l’hiver — Marque-Page</title>
+    <meta name="description" content="Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver à la librairie Marque-Page.">
+
+    <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="header__logo" href="index.html">
+        <img src="assets/icons/logo.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+
+      <button class="menu-button" type="button" popovertarget="menu" aria-controls="menu" aria-expanded="false" aria-label="Menu principal">
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+        <span class="menu-button__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" popover aria-label="Menu principal">
+        <ul class="menu-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="rencontres.html" aria-current="page">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <nav class="breadcrumb" aria-label="Fil d’Ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Les rencontres</span></li>
+        </ol>
+      </nav>
+
+      <h1>Les rencontres de l’hiver</h1>
+      <p class="lead">Rencontres d’auteurs, clubs de lecture, lectures pour les enfants : le programme de l’hiver. Toutes les rencontres ont lieu dans la salle du fond, accessible en fauteuil.</p>
+
+      <!-- Filtres : un vrai formulaire GET, il fonctionne sans JavaScript -->
+      <form class="filter" action="rencontres.html" method="get">
+        <h2>Filtrer les rencontres</h2>
+        <p class="field">
+          <label for="filtre-type">Type</label>
+          <select id="filtre-type" name="type">
+            <option value="">Tous les types</option>
+            <option value="rencontre">Rencontre</option>
+            <option value="club">Club de lecture</option>
+            <option value="jeunesse">Lecture jeunesse</option>
+            <option value="atelier">Atelier</option>
+          </select>
+        </p>
+        <p class="field">
+          <label for="filtre-mois">Mois</label>
+          <select id="filtre-mois" name="mois">
+            <option value="">Tous les mois</option>
+            <option value="2027-01">Janvier 2027</option>
+            <option value="2027-02">Février 2027</option>
+          </select>
+        </p>
+        <button class="btn btn--primary" type="submit">Filtrer</button>
+      </form>
+
+      <section aria-labelledby="liste">
+        <h2 id="liste" class="result-count">6 rendez-vous cet hiver</h2>
+          <ul class="card-list">
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-1-rencontre-avec-helene-varenne.avif" alt="Une pile de romans neufs sur une table" width="640" height="427">
+                <div class="card__body">
+                  <p class="tag">Rencontre</p>
+                  <h3 class="card__title"><a href="rencontre-helene-varenne.html">Rencontre avec Hélène Varenne</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-01-08T19:00">Ven. 8 janv. · 19 h</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Sur réservation · 40 places</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-2-club-de-lecture-premiers-romans.avif" alt="Des lecteurs autour d’une table, livres ouverts" width="640" height="427" loading="lazy">
+                <div class="card__body">
+                  <p class="tag">Club de lecture</p>
+                  <h3 class="card__title"><a href="club-premiers-romans.html">Club de lecture : premiers romans</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-01-12T18:30">Mar. 12 janv. · 18 h 30</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Entrée libre · 15 places</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-3-contes-au-coin-du-feu.avif" alt="Un album illustré ouvert, des mains d’enfant" width="640" height="425" loading="lazy">
+                <div class="card__body">
+                  <p class="tag">Lecture jeunesse</p>
+                  <h3 class="card__title"><a href="rencontres.html">Contes au coin du feu</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-01-13T15:00">Mer. 13 janv. · 15 h</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Dès 4 ans · gratuit</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-4-rencontre-avec-samuel-kerbrat.avif" alt="Une table de dédicace, un stylo et un livre" width="640" height="427" loading="lazy">
+                <div class="card__body">
+                  <p class="tag">Rencontre</p>
+                  <h3 class="card__title"><a href="rencontres.html">Rencontre avec Samuel Kerbrat</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-01-23T17:00">Sam. 23 janv. · 17 h</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Sur réservation · 40 places</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-5-club-de-lecture-polars.avif" alt="Un roman policier et une tasse de café" width="640" height="480" loading="lazy">
+                <div class="card__body">
+                  <p class="tag">Club de lecture</p>
+                  <h3 class="card__title"><a href="rencontres.html">Club de lecture : polars</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-01-26T18:30">Mar. 26 janv. · 18 h 30</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Entrée libre · 15 places</p>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card">
+                <img class="card__image" src="assets/img/item-6-atelier-d-ecriture.avif" alt="Un carnet et un stylo sur une table en bois" width="640" height="427" loading="lazy">
+                <div class="card__body">
+                  <p class="tag">Atelier</p>
+                  <h3 class="card__title"><a href="rencontres.html">Atelier d’écriture : la nouvelle</a></h3>
+                  <p class="card__meta"><img src="assets/icons/calendrier.svg" alt="" width="24" height="24"> <time datetime="2027-02-06T10:00">Sam. 6 févr. · 10 h</time></p>
+                  <p class="card__meta"><img src="assets/icons/personnes.svg" alt="" width="24" height="24"> Sur réservation · 10 places · 15 €</p>
+                </div>
+              </article>
+            </li>
+          </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="site-footer__logo" href="index.html">
+        <img src="assets/icons/logo-clair.svg" alt="Marque-Page — accueil" width="150" height="32">
+      </a>
+      <address class="site-footer__address">
+        <p><strong>Librairie indépendante et café</strong></p>
+        <p>21 rue des Tilleuls, 25200 Montbéliard</p>
+        <p>du mardi au samedi, 9 h 30 – 19 h · dimanche, 10 h – 13 h</p>
+        <p><img src="assets/icons/courriel-clair.svg" alt="" width="24" height="24"> <a href="mailto:lire@librairie-marquepage.fr">lire@librairie-marquepage.fr</a></p>
+        <p><img src="assets/icons/telephone-clair.svg" alt="" width="24" height="24"> <a href="tel:+33353010088">03 53 01 00 88</a></p>
+      </address>
+      <nav aria-label="Pied de page">
+        <ul class="footer-list">
+          <li><a href="rencontres.html">Les rencontres</a></li>
+          <li><a href="la-librairie.html">La librairie</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </nav>
+      <p class="copyright"><small>© 2027 Marque-Page</small></p>
+    </footer>
+  </body>
+</html>
