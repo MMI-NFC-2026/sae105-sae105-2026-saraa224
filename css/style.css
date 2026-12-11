@@ -897,11 +897,12 @@ main a:not(.btn) {
 }
 
 .video video {
-  width: 100%;
+  width: min(100%, 39rem);
   height: auto;
-  aspect-ratio: var(--ratio-video);
+  max-height: 80vh;
+  margin-inline: auto;
   background: var(--surface-dark);
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .quote {

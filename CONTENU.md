@@ -202,7 +202,7 @@ Le Silence des forges, Éditions de l’Établi, 192 pages, 18 €. Pas encore
 - Fil d’Ariane : Accueil  /  La librairie
 - Titre : La librairie
 - Chapô : Marque-Page a ouvert en 2018 dans une ancienne mercerie du centre-ville. Trois libraires, 12 000 livres, et une conviction : une librairie est un lieu où l’on reste.
-- Vidéo : Une rencontre d’autrice — 1 min 30, sous-titrée (à trouver sur Pexels, recherche : « bookstore reading event »)
+- Vidéo : Une rencontre d’autrice — extrait fourni de 12 secondes, sous-titres descriptifs
 
 **Notre histoire**
 
