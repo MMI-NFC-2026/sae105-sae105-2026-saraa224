@@ -8,7 +8,8 @@
 
     <link rel="icon" href="assets/favicons/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/style.css">
-    <script src="menu.js" defer></script>
+    <script type="module" src="src/js/script.js"></script>
+    <link rel="stylesheet" href="css/lightbox.css">
   </head>
   <body>
     <header class="header">
@@ -48,7 +49,9 @@
       </header>
 
       <figure class="figure">
-        <img src="assets/img/item-1-rencontre-avec-helene-varenne.avif" alt="Une pile de romans neufs sur une table" width="640" height="427">
+        <button class="photo-button" type="button" aria-label="Agrandir la photo : Une pile de romans neufs sur une table">
+          <img src="assets/img/thumbnails/item-1-rencontre-avec-helene-varenne.avif" alt="Une pile de romans neufs sur une table" data-full-img="assets/img/item-1-rencontre-avec-helene-varenne-grand.avif" width="640" height="427">
+        </button>
         <figcaption>Les Rives, en vitrine de la librairie depuis sa sortie.</figcaption>
       </figure>
 
@@ -80,8 +83,16 @@
       <section class="section" aria-labelledby="images">
         <h2 id="images">En images</h2>
         <ul class="gallery">
-          <li><img src="assets/img/fiche-1-galerie-1.avif" alt="Le café de la librairie, côté fenêtre" width="427" height="640" loading="lazy"></li>
-          <li><img src="assets/img/fiche-1-galerie-2.avif" alt="Un lecteur plongé dans un livre, au café" width="427" height="640" loading="lazy"></li>
+          <li>
+            <button class="photo-button" type="button" aria-label="Agrandir la photo : Le café de la librairie, côté fenêtre">
+              <img src="assets/img/thumbnails/fiche-1-galerie-1.avif" alt="Le café de la librairie, côté fenêtre" data-full-img="assets/img/fiche-1-galerie-1-grand.avif" width="427" height="640" loading="lazy">
+            </button>
+          </li>
+          <li>
+            <button class="photo-button" type="button" aria-label="Agrandir la photo : Un lecteur plongé dans un livre, au café">
+              <img src="assets/img/thumbnails/fiche-1-galerie-2.avif" alt="Un lecteur plongé dans un livre, au café" data-full-img="assets/img/fiche-1-galerie-2-grand.avif" width="427" height="640" loading="lazy">
+            </button>
+          </li>
         </ul>
       </section>
 
@@ -102,6 +113,24 @@
         </ul>
       </section>
     </main>
+
+    <dialog id="lightbox" aria-label="Photo agrandie">
+      <button class="lightbox__close" type="button" aria-label="Fermer la photo" autofocus>
+        <img src="assets/icons/fermer.svg" alt="" width="24" height="24">
+      </button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__image" src="" alt="">
+        <figcaption class="lightbox__caption" aria-live="polite" hidden></figcaption>
+      </figure>
+      <div class="lightbox__nav">
+        <button class="lightbox__button" type="button" data-direction="previous" aria-label="Photo précédente">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+        <button class="lightbox__button" type="button" data-direction="next" aria-label="Photo suivante">
+          <img src="assets/icons/fleche.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </dialog>
 
     <footer class="site-footer">
       <a class="site-footer__logo" href="index.html">

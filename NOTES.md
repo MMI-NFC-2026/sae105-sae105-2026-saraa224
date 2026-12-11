@@ -32,4 +32,6 @@ Images attendues mais absentes de `medias/` : poster de la vidéo et plan d’ac
 
 ## Le JavaScript
 
+Demande #3 : lightbox des fiches (dialog natif, src/js/lightbox.js, bouton autour de chaque photo pour le clavier)
+
 ## L’IA
