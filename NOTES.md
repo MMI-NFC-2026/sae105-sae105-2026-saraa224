@@ -4,11 +4,12 @@ Pour chaque section, note au fil de la semaine tes choix et tes difficultés : 
 
 ## La maquette
 
-Figma demande une connexion : comparaison visuelle directe indisponible. La mise en page suit le relevé mobile 360 px fourni (couleurs, typographies, espacements, cartes inclinées et grilles responsives).
+L’écran « La librairie » du Figma (node 32-307) a été comparé à 360 px ; les trois coups de cœur sans couvertures suivent la référence.
 
 ## Le HTML
 
 Textes conservés. Les sources photo des cartes, de l’accroche et des galeries pointent vers les exports AVIF réels, avec leurs dimensions. `role="list"` a été ajouté à la liste ordonnée des étapes pour préserver son annonce avec `list-style: none`. Les icônes/footer disposent de versions adaptées au contraste crème/violet.
+Demande client #2 : coups de cœur de janvier ajoutés sur la-librairie, rendu vérifié contre la maquette
 
 ## Le CSS
 
